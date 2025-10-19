@@ -1,0 +1,90 @@
+[
+    {
+        "name": "Cat",
+        "tags": [
+            "animals",
+            "cat",
+            "kitten",
+            "kitty",
+            "mammal",
+            "orange",
+            "scratch cat"
+        ],
+        "isStage": false,
+        "variables": {},
+        "costumes": [
+            {
+                "assetId": "bcf454acf82e4504149f7ffe07081dbc",
+                "name": "cat-a",
+                "bitmapResolution": 1,
+                "md5ext": "bcf454acf82e4504149f7ffe07081dbc.svg",
+                "dataFormat": "svg",
+                "rotationCenterX": 48,
+                "rotationCenterY": 50
+            },
+            {
+                "assetId": "0fb9be3e8397c983338cb71dc84d0b25",
+                "name": "cat-b",
+                "bitmapResolution": 1,
+                "md5ext": "0fb9be3e8397c983338cb71dc84d0b25.svg",
+                "dataFormat": "svg",
+                "rotationCenterX": 46,
+                "rotationCenterY": 53
+            }
+        ],
+        "sounds": [
+            {
+                "assetId": "83c36d806dc92327b9e7049a565c6bff",
+                "name": "Meow",
+                "dataFormat": "wav",
+                "format": "",
+                "rate": 44100,
+                "sampleCount": 37376,
+                "md5ext": "83c36d806dc92327b9e7049a565c6bff.wav"
+            }
+        ],
+        "blocks": {}
+    },
+    {
+        "name": "Bear",
+        "tags": [
+            "animals",
+            "ipzy",
+            "walking"
+        ],
+        "isStage": false,
+        "variables": {},
+        "costumes": [
+            {
+                "assetId": "deef1eaa96d550ae6fc11524a1935024",
+                "name": "bear-a",
+                "bitmapResolution": 1,
+                "md5ext": "deef1eaa96d550ae6fc11524a1935024.svg",
+                "dataFormat": "svg",
+                "rotationCenterX": 100,
+                "rotationCenterY": 90
+            },
+            {
+                "assetId": "6f303e972f33fcb7ef36d0d8012d0975",
+                "name": "bear-b",
+                "bitmapResolution": 1,
+                "md5ext": "6f303e972f33fcb7ef36d0d8012d0975.svg",
+                "dataFormat": "svg",
+                "rotationCenterX": 94,
+                "rotationCenterY": 190.66666666666666
+            }
+        ],
+        "sounds": [
+            {
+                "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+                "name": "pop",
+                "dataFormat": "wav",
+                "format": "",
+                "rate": 44100,
+                "sampleCount": 1032,
+                "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+            }
+        ],
+        "blocks": {}
+    }
+]

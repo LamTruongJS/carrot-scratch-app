@@ -1,0 +1,9 @@
+{
+    "folderName": "data",
+    "subDirs": {
+        "images": "images",
+        "videos": "videos",
+        "sounds": "sounds"
+    },
+    "envVar": "DATA_DIR"
+}

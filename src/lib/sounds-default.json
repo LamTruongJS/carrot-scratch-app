@@ -1,0 +1,34 @@
+[
+    {
+        "name": "Meow",
+        "tags": [
+            "animals",
+            "cat",
+            "kitten",
+            "kitty",
+            "mammal",
+            "orange",
+            "scratch cat"
+        ],
+        "assetId": "83c36d806dc92327b9e7049a565c6bff",
+        "dataFormat": "wav",
+        "md5ext": "83c36d806dc92327b9e7049a565c6bff.wav",
+        "sampleCount": 37376,
+        "rate": 44100,
+        "format": ""
+    },
+    {
+        "name": "pop",
+        "tags": [
+            "animals",
+            "ipzy",
+            "walking"
+        ],
+        "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+        "dataFormat": "wav",
+        "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav",
+        "sampleCount": 1032,
+        "rate": 44100,
+        "format": ""
+    }
+]

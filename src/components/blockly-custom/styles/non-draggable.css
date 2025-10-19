@@ -1,0 +1,38 @@
+/* Styles for non-draggable blocks */
+.blocklyFlyout .blocklyDraggable[data-id*="variables_make_variable"] {
+    cursor: pointer !important;
+    user-select: none !important;
+    pointer-events: auto !important;
+    position: relative !important;
+}
+
+.blocklyFlyout .blocklyDraggable[data-id*="variables_make_variable"]:hover {
+    opacity: 0.8 !important;
+    transform: scale(1.05) !important;
+    transition: all 0.2s ease !important;
+}
+
+/* Prevent the block from being dragged out of toolbox */
+.blocklyFlyout .blocklyDraggable[data-id*="variables_make_variable"] {
+    -webkit-user-drag: none !important;
+    -khtml-user-drag: none !important;
+    -moz-user-drag: none !important;
+    -o-user-drag: none !important;
+    user-drag: none !important;
+}
+
+/* Prevent block creation in workspace */
+.blocklyBlockCanvas .blocklyDraggable[data-id*="variables_make_variable"] {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+}
+
+/* Additional prevention for any Make a Variable blocks */
+.blocklyWorkspace .blocklyDraggable[data-id*="variables_make_variable"] {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+}

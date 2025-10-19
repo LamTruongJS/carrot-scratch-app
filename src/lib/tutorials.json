@@ -1,0 +1,1265 @@
+[
+  {
+    "id": "getting-started",
+    "title": "Getting Started",
+    "titleVi": "Bắt Đầu",
+    "category": "getting-started",
+    "difficulty": "getting-started",
+    "description": "Learn the basics of visual programming languag",
+    "descriptionVi": "Học những điều cơ bản về lập trình trực quan",
+    "image": "getting-started.jpg",
+    "tags": [
+      "animation",
+      "basics"
+    ],
+    "steps": [
+      {
+        "title": "Add a move block",
+        "titleVi": "Thêm khối di chuyển",
+        "content": "Add a move block to the scripts area to make your sprite move.",
+        "contentVi": "Thêm khối di chuyển vào vùng script để làm nhân vật di chuyển.",
+        "image": "getting-started_01_add-move-block.gif",
+        "instruction": ""
+      },
+      {
+        "title": "Add a say block",
+        "titleVi": "Thêm khối nói",
+        "content": "Add a say block to the scripts area to make your sprite say something.",
+        "contentVi": "Thêm khối nói vào vùng script để làm nhân vật nói điều gì đó.",
+        "image": "getting-started_02_add-say-block.gif",
+        "instruction": ""
+      },
+      {
+        "title": "Click the green flag to start",
+        "titleVi": "Nhấn cờ xanh để bắt đầu",
+        "content": "Click the green flag to start your program.",
+        "contentVi": "Nhấn cờ xanh để bắt đầu chương trình của bạn.",
+        "image": "getting-started_03_click-green-flag.gif",
+        "instruction": ""
+      }
+    ]
+  },
+  {
+    "id": "add-backdrop",
+    "title": "Add a Backdrop",
+    "titleVi": "Thêm Phông Nền",
+    "category": "getting-started",
+    "difficulty": "getting-started",
+    "description": "Learn the basics of visual programming languag",
+    "descriptionVi": "Học những điều cơ bản về lập trình trực quan",
+    "image": "add-backdrop.jpg",
+    "tags": [
+      "art",
+      "games",
+      "stories"
+    ],
+    "steps": [
+      {
+        "title": "Add a Backdrop",
+        "titleVi": "Thêm phông nền",
+        "content": "Add a Backdrop to the scripts area to make your sprite move.",
+        "contentVi": "Thêm phông nền vào vùng script để làm nhân vật di chuyển.",
+        "image": "add-backdrop_01_add-backdrop.png",
+        "instruction": ""
+      }
+    ]
+  },
+  {
+    "id": "add-sprite",
+    "title": "Add a Sprite",
+    "titleVi": "Thêm Nhân Vật",
+    "category": "getting-started",
+    "difficulty": "getting-started",
+    "description": "Learn the basics of visual programming languag",
+    "descriptionVi": "Học những điều cơ bản về lập trình trực quan",
+    "image": "add-sprite.jpg",
+    "tags": [
+      "art",
+      "games",
+      "stories"
+    ],
+    "steps": [
+      {
+        "title": "Add a Sprite",
+        "titleVi": "Thêm nhân vật",
+        "content": "Add a Sprite to the scripts area to make your sprite move.",
+        "contentVi": "Thêm nhân vật vào vùng script để làm nhân vật di chuyển.",
+        "image": "add-sprite_01_add-sprite.png",
+        "instruction": ""
+      }
+    ]
+  },
+  {
+    "id": "animation-a-sprite",
+    "title": "Animation a Sprite",
+    "titleVi": "Nhân vật Hoạt Hình",
+    "category": "getting-started",
+    "difficulty": "getting-started",
+    "description": "Learn how to animate your sprite",
+    "descriptionVi": "Học cách hoạt hình nhân vật",
+    "image": "animation-a-sprite.jpg",
+    "tags": [
+      "art",
+      "games",
+      "stories",
+      "animation"
+    ],
+    "steps": [
+      {
+        "title": "Animate a Sprite",
+        "titleVi": "Hoạt hình nhân vật",
+        "content": "Animate a Sprite to make your sprite move.",
+        "contentVi": "Hoạt hình nhân vật để làm nhân vật di chuyển.",
+        "image": "animation-a-sprite_01_animate-sprite.png",
+        "instruction": ""
+      }
+    ]
+  },
+  {
+    "id": "use-arrow-keys",
+    "title": "Use Arrow Keys",
+    "titleVi": "Sử Dụng Phím Mũi Tên",
+    "category": "basic",
+    "difficulty": "basic",
+    "description": "Learn how to use arrow keys to move your sprite",
+    "descriptionVi": "Học cách sử dụng phím mũi tên để di chuyển nhân vật",
+    "image": "move-arrow-keys.jpg",
+    "tags": [
+      "animation",
+      "sprites",
+      "games"
+    ],
+    "steps": [
+      {
+        "title": "Move Left and Right",
+        "titleVi": "Di chuyển trái và phải",
+        "content": "Click on the 'Move Left' and 'Move Right' blocks to move your sprite left and right.",
+        "contentVi": "Nhấn vào các khối 'Di chuyển trái' và 'Di chuyển phải' để di chuyển nhân vật trái và phải.",
+        "image": "use-arrow-keys_01_move-left-right.png",
+        "instruction": ""
+      },
+      {
+        "title": "Move Up and Down",
+        "titleVi": "Di chuyển lên và xuống",
+        "content": "Click on the 'Move Up' and 'Move Down' blocks to move your sprite up and down.",
+        "contentVi": "Nhấn vào các khối 'Di chuyển lên' và 'Di chuyển xuống' để di chuyển nhân vật lên và xuống.",
+        "image": "use-arrow-keys_02_move-up-down.png",
+        "instruction": ""
+      }
+    ]
+  },
+  {
+    "id": "change-size",
+    "title": "Change Size",
+    "titleVi": "Thay Đổi Kích Thước",
+    "category": "basic",
+    "difficulty": "basic",
+    "description": "Learn how to change the size of your sprite",
+    "descriptionVi": "Học cách thay đổi kích thước nhân vật",
+    "image": "change-size.jpg",
+    "tags": [
+      "games",
+      "pong",
+      "physics"
+    ],
+    "steps": [
+      {
+        "title": "Change Size",
+        "titleVi": "Thay đổi kích thước",
+        "content": "Click on the 'Change Size' block to change the size of your sprite.",
+        "contentVi": "Nhấn vào khối 'Thay đổi kích thước' để thay đổi kích thước nhân vật.",
+        "image": "change-size_01_change-size.png",
+        "instruction": ""
+      }
+    ]
+  },
+  {
+    "id": "glide-around",
+    "title": "Glide Around",
+    "titleVi": "Lướt Xung Quanh",
+    "category": "basic",
+    "difficulty": "basic",
+    "description": "Learn how to glide your sprite around the stage",
+    "descriptionVi": "Học cách làm nhân vật lướt xung quanh sân khấu",
+    "image": "glide-around.jpg",
+    "tags": [
+      "animation",
+      "music",
+      "stories"
+    ],
+    "steps": [
+      {
+        "title": "Glide Around",
+        "titleVi": "Lướt xung quanh",
+        "content": "Click on the 'Glide Around' block to glide your sprite around the stage.",
+        "contentVi": "Nhấn vào khối 'Lướt xung quanh' để làm nhân vật lướt xung quanh sân khấu.",
+        "image": "glide-around_01_glide-around.png",
+        "instruction": ""
+      },
+      {
+        "title": "Glide to a Point",
+        "titleVi": "Lướt đến một điểm",
+        "content": "Click on the 'Glide to a Point' block to glide your sprite to a point.",
+        "contentVi": "Nhấn vào khối 'Lướt đến một điểm' để làm nhân vật lướt đến một điểm.",
+        "image": "glide-around_02_glide-to-point.png",
+        "instruction": ""
+      }
+    ]
+  },
+  {
+    "id": "make-it-spin",
+    "title": "Make it Spin",
+    "titleVi": "Làm Cho Nó Xoay",
+    "category": "basic",
+    "difficulty": "basic",
+    "description": "Learn how to make your sprite spin",
+    "descriptionVi": "Học cách làm nhân vật xoay",
+    "image": "spin.jpg",
+    "tags": [
+      "animation"
+    ],
+    "steps": [
+      {
+        "title": "turn",
+        "titleVi": "Xoay",
+        "content": "Click on the 'turn' block to make your sprite spin.",
+        "contentVi": "Nhấn vào khối 'Xoay' để làm nhân vật xoay.",
+        "image": "make-it-spin_01_turn.png",
+        "instruction": ""
+      },
+      {
+        "title": "Set Direction",
+        "titleVi": "Đặt hướng",
+        "content": "Click on the 'Set Direction' block to set the direction of your sprite.",
+        "contentVi": "Nhấn vào khối 'Đặt hướng' để đặt hướng của nhân vật.",
+        "image": "make-it-spin_02_set-direction.png",
+        "instruction": ""
+      }
+    ]
+  },
+  {
+    "id": "record-a-sound",
+    "title": "Record a Sound",
+    "titleVi": "Ghi Âm",
+    "category": "basic",
+    "difficulty": "basic",
+    "description": "Learn how to record a sound",
+    "descriptionVi": "Học cách ghi âm",
+    "image": "record-a-sound.jpg",
+    "tags": [
+      "music",
+      "games",
+      "stories"
+    ],
+    "steps": [
+      {
+        "title": "Click on the 'Sounds' Tab",
+        "titleVi": "Nhấn vào tab 'Âm thanh'",
+        "content": "Click on the 'Sounds' tab to record a sound.",
+        "contentVi": "Nhấn vào tab 'Âm thanh' để ghi âm.",
+        "image": "record-a-sound_01_click-sounds-tab.png",
+        "instruction": ""
+      },
+      {
+        "title": "Click 'Add Sound' and 'Record Sound'",
+        "titleVi": "Nhấn 'Thêm âm thanh' và 'Ghi âm'",
+        "content": "Click on the 'Add Sound' and 'Record Sound' blocks to record a sound.",
+        "contentVi": "Nhấn vào các khối 'Thêm âm thanh' và 'Ghi âm' để ghi âm.",
+        "image": "record-a-sound_02_add-sound-record.png",
+        "instruction": ""
+      },
+      {
+        "title": "Click 'Start Recording'",
+        "titleVi": "Nhấn 'Bắt đầu ghi âm'",
+        "content": "Click on the 'Start Recording' block to start recording a sound.",
+        "contentVi": "Nhấn vào khối 'Bắt đầu ghi âm' để bắt đầu ghi âm.",
+        "image": "record-a-sound_03_start-recording.png",
+        "instruction": ""
+      },
+      {
+        "title": "Click 'Stop Recording'",
+        "titleVi": "Nhấn 'Dừng ghi âm'",
+        "content": "Click on the 'Stop Sound' block to stop the recorded sound.",
+        "contentVi": "Nhấn vào khối 'Dừng âm thanh' để dừng âm thanh đã ghi.",
+        "image": "record-a-sound_04_stop-recording.png",
+        "instruction": ""
+      },
+      {
+        "title": "Click 'Save Recording'",
+        "titleVi": "Nhấn 'Lưu ghi âm'",
+        "content": "Click on the 'Save Sound' block to save the recorded sound.",
+        "contentVi": "Nhấn vào khối 'Lưu âm thanh' để lưu âm thanh đã ghi.",
+        "image": "record-a-sound_05_save-recording.png",
+        "instruction": ""
+      },
+      {
+        "title": "Choose Your Sound",
+        "titleVi": "Chọn âm thanh của bạn",
+        "content": "Click on the 'Choose Your Sound' block to choose the recorded sound.",
+        "contentVi": "Nhấn vào khối 'Chọn âm thanh của bạn' để chọn âm thanh đã ghi.",
+        "image": "record-a-sound_06_choose-sound.png",
+        "instruction": ""
+      },
+      {
+        "title": "Play your sound",
+        "titleVi": "Phát âm thanh của bạn",
+        "content": "Click on the 'Play your sound' block to play the recorded sound.",
+        "contentVi": "Nhấn vào khối 'Phát âm thanh của bạn' để phát âm thanh đã ghi.",
+        "image": "record-a-sound_07_play-sound.png",
+        "instruction": ""
+      }
+    ]
+  },
+  {
+    "id": "hide-and-show",
+    "title": "Hide and Show",
+    "titleVi": "Ẩn Và Hiện",
+    "category": "basic",
+    "difficulty": "basic",
+    "description": "Learn how to hide and show your sprite",
+    "descriptionVi": "Học cách ẩn và hiện nhân vật",
+    "image": "hide-and-show.jpg",
+    "tags": [
+      "games",
+      "stories"
+    ],
+    "steps": [
+      {
+        "title": "Hide and Show",
+        "titleVi": "Ẩn Và Hiện",
+        "content": "Click on the 'Hide and Show' block to hide and show your sprite.",
+        "contentVi": "Nhấn vào khối 'Ẩn Và Hiện' để ẩn và hiện nhân vật.",
+        "image": "hide-and-show_01_hide-and-show.png",
+        "instruction": ""
+      }
+    ]
+  },
+  {
+    "id": "make-it-fly",
+    "title": "Make it Fly",
+    "titleVi": "Làm Cho Nó Bay",
+    "category": "intermediate",
+    "difficulty": "intermediate",
+    "description": "Learn how to make your sprite fly",
+    "descriptionVi": "Học cách làm nhân vật bay",
+    "image": "make-it-fly.jpg",
+    "tags": [
+      "animation"
+    ],
+    "steps": [
+      {
+        "title": "Choose a Sky Background",
+        "titleVi": "Chọn phông nền bầu trời",
+        "content": "Click on the 'Choose a Sky Background' block to choose a sky background.",
+        "contentVi": "Nhấn vào khối 'Chọn phông nền bầu trời' để chọn phông nền bầu trời.",
+        "image": "make-it-fly_01_choose-sky-background.png",
+        "instruction": ""
+      },
+      {
+        "title": "Choose a Character",
+        "titleVi": "Chọn nhân vật",
+        "content": "Click on the 'Choose a Character' block to choose a character.",
+        "contentVi": "Nhấn vào khối 'Chọn nhân vật' để chọn nhân vật.",
+        "image": "make-it-fly_02_choose-character.png",
+        "instruction": ""
+      },
+      {
+        "title": "Say Something",
+        "titleVi": "Nói điều gì đó",
+        "content": "Click on the 'Say Something' block to say something.",
+        "contentVi": "Nhấn vào khối 'Nói điều gì đó' để nói điều gì đó.",
+        "image": "make-it-fly_03_say-something.png",
+        "instruction": ""
+      },
+      {
+        "title": "Move With Arrow Keys",
+        "titleVi": "Di chuyển bằng phím mũi tên",
+        "content": "Click on the 'Move With Arrow Keys' block to move with arrow keys.",
+        "contentVi": "Nhấn vào khối 'Di chuyển bằng phím mũi tên' để di chuyển bằng phím mũi tên.",
+        "image": "make-it-fly_04_move-arrow-keys.png",
+        "instruction": ""
+      },
+      {
+        "title": "Choose an Object to Collect",
+        "titleVi": "Chọn vật thể để thu thập",
+        "content": "Click on the 'Choose an Object to Collect' block to choose an object to collect.",
+        "contentVi": "Nhấn vào khối 'Chọn vật thể để thu thập' để chọn vật thể để thu thập.",
+        "image": "make-it-fly_05_choose-object-collect.png",
+        "instruction": ""
+      },
+      {
+        "title": "Make the Object Move",
+        "titleVi": "Làm vật thể di chuyển",
+        "content": "Click on the 'Make the Object Move' block to make the object move.",
+        "contentVi": "Nhấn vào khối 'Làm vật thể di chuyển' để làm vật thể di chuyển.",
+        "image": "make-it-fly_06_make-object-move.png",
+        "instruction": ""
+      },
+      {
+        "title": "Select Your Character",
+        "titleVi": "Chọn nhân vật của bạn",
+        "content": "Click on the 'Select Your Character' block to select your character.",
+        "contentVi": "Nhấn vào khối 'Chọn nhân vật của bạn' để chọn nhân vật của bạn.",
+        "image": "make-it-fly_07_select-character.png",
+        "instruction": ""
+      },
+      {
+        "title": "Add a Score",
+        "titleVi": "Thêm điểm số",
+        "content": "Click on the 'Add a Score' block to add a score.",
+        "contentVi": "Nhấn vào khối 'Thêm điểm số' để thêm điểm số.",
+        "image": "make-it-fly_08_add-score.png",
+        "instruction": ""
+      },
+      {
+        "title": "Keep Score",
+        "titleVi": "Giữ điểm số",
+        "content": "Click on the 'Keep Score' block to keep score.",
+        "contentVi": "Nhấn vào khối 'Giữ điểm số' để giữ điểm số.",
+        "image": "make-it-fly_09_keep-score.png",
+        "instruction": ""
+      },
+      {
+        "title": "Add Scenery",
+        "titleVi": "Thêm cảnh quan",
+        "content": "Click on the 'Add Scenery' block to add scenery.",
+        "contentVi": "Nhấn vào khối 'Thêm cảnh quan' để thêm cảnh quan.",
+        "image": "make-it-fly_10_add-scenery.png",
+        "instruction": ""
+      },
+      {
+        "title": "Say Something",
+        "titleVi": "Nói điều gì đó",
+        "content": "Click on the 'Say Something' block to say something.",
+        "contentVi": "Nhấn vào khối 'Nói điều gì đó' để nói điều gì đó.",
+        "image": "make-it-fly_11_say-something-2.png",
+        "instruction": ""
+      },
+      {
+        "title": "Move the Scenery",
+        "titleVi": "Di chuyển cảnh quan",
+        "content": "Click on the 'Move the Scenery' block to move the scenery.",
+        "contentVi": "Nhấn vào khối 'Di chuyển cảnh quan' để di chuyển cảnh quan.",
+        "image": "make-it-fly_12_move-scenery.png",
+        "instruction": ""
+      },
+      {
+        "title": "Next Costume",
+        "titleVi": "Trang phục tiếp theo",
+        "content": "Click on the 'Next Costume' block to next costume.",
+        "contentVi": "Nhấn vào khối 'Trang phục tiếp theo' để chuyển trang phục tiếp theo.",
+        "image": "make-it-fly_13_next-costume.png",
+        "instruction": ""
+      }
+    ]
+  },
+  {
+    "id": "make-music",
+    "title": "Make Music",
+    "titleVi": "Tạo Nhạc",
+    "category": "intermediate",
+    "difficulty": "intermediate",
+    "description": "Learn how to make music",
+    "descriptionVi": "Học cách tạo nhạc",
+    "image": "make-music.jpg",
+    "tags": [
+      "ai",
+      "games",
+      "ideas"
+    ],
+    "steps": [
+      {
+        "title": "Pick an Instrument Sprite",
+        "titleVi": "Chọn nhân vật nhạc cụ",
+        "content": "Click on the 'Pick an Instrument Sprite' block to pick an instrument sprite.",
+        "image": "make-music_01_pick-instrument-sprite.png",
+        "instruction": ""
+      },
+      {
+        "title": "Play Sound When Clicked",
+        "titleVi": "Phát âm thanh khi nhấn",
+        "content": "Click on the 'Play Sound When Clicked' block to play a sound when clicked.",
+        "image": "make-music_02_play-sound-when-clicked.png",
+        "instruction": ""
+      },
+      {
+        "title": "Create a Song",
+        "titleVi": "Tạo bài hát",
+        "content": "Click on the 'Create a Song' block to create a song.",
+        "image": "make-music_03_create-song.png",
+        "instruction": ""
+      },
+      {
+        "title": "Choose a Drum & Make a Beat",
+        "titleVi": "Chọn một chiếc kem & tạo một bài hát",
+        "content": "Click on the 'Choose a Drum & Make a Beat' block to choose a drum & make a beat.",
+        "image": "make-music_04_choose-drum-make-beat.png",
+        "instruction": ""
+      },
+      {
+        "title": "Choose the Microphone Sprite & Surprise Beatbox",
+        "titleVi": "Chọn nhân vật microphone & surprise beatbox",
+        "content": "Click on the 'Choose the Microphone Sprite & Surprise Beatbox' block to choose the microphone sprite & surprise beatbox.",
+        "image": "make-music_05_choose-microphone-beatbox.png",
+        "instruction": ""
+      }
+    ]
+  },
+  {
+    "id": "animate-a-name",
+    "title": "Animate a Name",
+    "titleVi": "Tạo Hoạt Hình Tên",
+    "category": "prompts",
+    "difficulty": "prompts",
+    "description": "Learn how to animate a name with letters",
+    "descriptionVi": "Học cách tạo hoạt hình cho tên bằng các chữ cái",
+    "image": "animate-a-name.jpg",
+    "tags": [
+      "animation",
+      "art"
+    ],
+    "steps": [
+      {
+        "title": "Pick a Letter Sprite",
+        "titleVi": "Chọn nhân vật chữ cái",
+        "content": "Click on the 'Pick a Letter Sprite' block to pick a letter sprite.",
+        "image": "animate-a-name_01_pick-letter-sprite.png",
+        "instruction": ""
+      },
+      {
+        "title": "Play a Sound When Clicked",
+        "titleVi": "Phát âm thanh khi nhấn",
+        "content": "Click on the 'Play a Sound When Clicked' block to play a sound when clicked.",
+        "image": "animate-a-name_02_play-sound-when-clicked.png",
+        "instruction": ""
+      },
+      {
+        "title": "Pick Another Letter Sprite",
+        "titleVi": "Chọn nhân vật chữ cái khác",
+        "content": "Click on the 'Pick Another Letter Sprite' block to pick another letter sprite.",
+        "image": "animate-a-name_03_pick-another-letter.png",
+        "instruction": ""
+      },
+      {
+        "title": "Change Costume When Clicked",
+        "titleVi": "Thay đổi trang phục khi nhấn",
+        "content": "Click on the 'Change Costume When Clicked' block to change costume when clicked.",
+        "image": "animate-a-name_04_change-costume-when-clicked.png",
+        "instruction": ""
+      },
+      {
+        "title": "Pick Another Letter Sprite & Make It Spin",
+        "titleVi": "Chọn nhân vật chữ cái khác & làm nó quay",
+        "content": "Click on the 'Pick Another Letter Sprite & Make It Spin' block to pick another letter sprite & make it spin.",
+        "image": "animate-a-name_05_pick-letter-make-spin.png",
+        "instruction": ""
+      },
+      {
+        "title": "Pick Another Letter Sprite & Make It Grow",
+        "titleVi": "Chọn nhân vật chữ cái khác & làm nó lớn",
+        "content": "Click on the 'Pick Another Letter Sprite & Make It Grow' block to pick another letter sprite & make it grow.",
+        "image": "animate-a-name_06_pick-letter-make-grow.png",
+        "instruction": ""
+      }
+    ]
+  },
+  {
+    "id": "animate-a-character",
+    "title": "Animate a Character",
+    "titleVi": "Tạo Hoạt Hình Nhân Vật",
+    "category": "prompts",
+    "difficulty": "prompts",
+    "description": "Learn how to animate a character",
+    "descriptionVi": "Học cách tạo hoạt hình cho nhân vật",
+    "image": "animate-a-character.jpg",
+    "tags": [
+      "ai",
+      "games",
+      "ideas"
+    ],
+    "steps": [
+      {
+        "title": "Add a Backdrop",
+        "titleVi": "Thêm phông nền",
+        "content": "Click on the 'Add a Backdrop' block to add a backdrop.",
+        "image": "animate-a-character_01_add-backdrop.png",
+        "instruction": ""
+      },
+      {
+        "title": "Add a Sprite",
+        "titleVi": "Thêm nhân vật",
+        "content": "Click on the 'Add a Sprite' block to add a sprite.",
+        "image": "animate-a-character_02_add-sprite.png",
+        "instruction": ""
+      },
+      {
+        "title": "Say Something",
+        "titleVi": "Nói điều gì đó",
+        "content": "Click on the 'Say Something' block to say something.",
+        "image": "animate-a-character_03_say-something.png",
+        "instruction": ""
+      },
+      {
+        "title": "Add Sound",
+        "titleVi": "Thêm âm thanh",
+        "content": "Click on the 'Add Sound' block to add a sound.",
+        "image": "animate-a-character_04_add-sound.png",
+        "instruction": ""
+      },
+      {
+        "title": "Animate Talking",
+        "titleVi": "Tạo hoạt hình nói",
+        "content": "Click on the 'Animate Talking' block to animate talking.",
+        "image": "animate-a-character_05_animate-talking.png",
+        "instruction": ""
+      },
+      {
+        "title": "Move Using Arrow Keys",
+        "titleVi": "Di chuyển bằng phím mũi tên",
+        "content": "Click on the 'Move Using Arrow Keys' block to move using arrow keys.",
+        "image": "animate-a-character_06_move-arrow-keys.png",
+        "instruction": ""
+      },
+      {
+        "title": "Jump",
+        "titleVi": "Nhảy",
+        "content": "Click on the 'Jump' block to jump.",
+        "image": "animate-a-character_07_jump.png",
+        "instruction": ""
+      },
+      {
+        "title": "Change Costume",
+        "titleVi": "Thay đổi trang phục",
+        "content": "Click on the 'Change Costume' block to change costume.",
+        "image": "animate-a-character_08_change-costume.png",
+        "instruction": ""
+      }
+    ]
+  },
+  {
+    "id": "create-a-story",
+    "title": "Create a Story",
+    "titleVi": "Tạo Câu Chuyện",
+    "category": "prompts",
+    "difficulty": "prompts",
+    "description": "Learn how to create a story",
+    "descriptionVi": "Học cách tạo câu chuyện",
+    "image": "tell-a-story.jpg",
+    "tags": [
+      "ai",
+      "games",
+      "ideas"
+    ],
+    "steps": [
+      {
+        "title": "Add a Backdrop",
+        "titleVi": "Thêm phông nền",
+        "content": "Click on the 'Add a Backdrop' block to add a backdrop.",
+        "image": "create-a-story_01_add-backdrop.png",
+        "instruction": ""
+      },
+      {
+        "title": "Add a Character",
+        "titleVi": "Thêm nhân vật",
+        "content": "Click on the 'Add a Character' block to add a character.",
+        "image": "create-a-story_02_add-character.png",
+        "instruction": ""
+      },
+      {
+        "title": "Say Something",
+        "titleVi": "Nói điều gì đó",
+        "content": "Click on the 'Say Something' block to say something.",
+        "image": "create-a-story_03_say-something.png",
+        "instruction": ""
+      },
+      {
+        "title": "Add Another Character",
+        "titleVi": "Thêm nhân vật khác",
+        "content": "Click on the 'Add Another Character' block to add another character.",
+        "image": "create-a-story_04_add-another-character.png",
+        "instruction": ""
+      },
+      {
+        "title": "Flip Direction",
+        "titleVi": "Lật hướng",
+        "content": "Click on the 'Flip Direction' block to flip direction.",
+        "image": "create-a-story_05_flip-direction.png",
+        "instruction": ""
+      },
+      {
+        "title": "Have A Conversation",
+        "titleVi": "Có một cuộc trò chuyện",
+        "content": "Click on the 'Have A Conversation' block to have a conversation.",
+        "image": "create-a-story_06_have-conversation.png",
+        "instruction": ""
+      },
+      {
+        "title": "Add Another Backdrop",
+        "titleVi": "Thêm phông nền khác",
+        "content": "Click on the 'Add Another Backdrop' block to add another backdrop.",
+        "image": "create-a-story_07_add-another-backdrop.png",
+        "instruction": ""
+      },
+      {
+        "title": "Switch Backdrops",
+        "titleVi": "Chuyển phông nền",
+        "content": "Click on the 'Switch Backdrops' block to switch backdrops.",
+        "image": "create-a-story_08_switch-backdrops.png",
+        "instruction": ""
+      },
+      {
+        "title": "Hide a Character",
+        "titleVi": "Ẩn nhân vật",
+        "content": "Click on the 'Hide a Character' block to hide a character.",
+        "image": "create-a-story_09_hide-character.png",
+        "instruction": ""
+      },
+      {
+        "title": "Show a Character",
+        "titleVi": "Hiển thị nhân vật",
+        "content": "Click on the 'Show a Character' block to show a character.",
+        "image": "create-a-story_10_show-character.png",
+        "instruction": ""
+      }
+    ]
+  },
+  {
+    "id": "imagine-a-world",
+    "title": "Imagine a World",
+    "titleVi": "Tưởng Tượng Một Thế Giới",
+    "category": "prompts",
+    "difficulty": "prompts",
+    "description": "Learn how to imagine a world",
+    "descriptionVi": "Học cách tưởng tượng một thế giới",
+    "image": "imagine.jpg",
+    "tags": [
+      "ai",
+      "games",
+      "ideas"
+    ],
+    "steps": [
+      {
+        "title": "Type What You Want to Say",
+        "titleVi": "Nhập điều gì đó",
+        "content": "Click on the 'Type What You Want to Say' block to type what you want to say.",
+        "image": "imagine-a-world_01_type-what-you-want.png",
+        "instruction": ""
+      },
+      {
+        "title": "Click the Green Flag to Start",
+        "titleVi": "Nhấn cờ xanh để bắt đầu",
+        "content": "Click on the 'Click the Green Flag to Start' block to click the green flag to start.",
+        "image": "imagine-a-world_02_click-green-flag.png",
+        "instruction": ""
+      },
+      {
+        "title": "Choose Any Backdrop",
+        "titleVi": "Chọn phông nền bất kỳ",
+        "content": "Click on the 'Choose Any Backdrop' block to choose any backdrop.",
+        "image": "imagine-a-world_03_choose-any-backdrop.png",
+        "instruction": ""
+      },
+      {
+        "title": "Choose Any Sprite",
+        "titleVi": "Chọn nhân vật bất kỳ",
+        "content": "Click on the 'Choose Any Sprite' block to choose any sprite.",
+        "image": "imagine-a-world_04_choose-any-sprite.png",
+        "instruction": ""
+      },
+      {
+        "title": "Please the Space Key to Glide",
+        "titleVi": "Nhấn phím space để lướt",
+        "content": "Click on the 'Please the Space Key to Glide' block to please the space key to glide.",
+        "image": "imagine-a-world_05_press-space-to-glide.png",
+        "instruction": ""
+      },
+      {
+        "title": "Choose Another Sprite",
+        "titleVi": "Chọn nhân vật khác",
+        "content": "Click on the 'Choose Another Sprite' block to choose another sprite.",
+        "image": "imagine-a-world_06_choose-another-sprite.png",
+        "instruction": ""
+      },
+      {
+        "title": "Move Left and Right",
+        "titleVi": "Di chuyển trái và phải",
+        "content": "Click on the 'Move Left and Right' block to move left and right.",
+        "image": "imagine-a-world_07_move-left-right.png",
+        "instruction": ""
+      },
+      {
+        "title": "Move Up and Down",
+        "titleVi": "Di chuyển lên và xuống",
+        "content": "Click on the 'Move Up and Down' block to move up and down.",
+        "image": "imagine-a-world_08_move-up-down.png",
+        "instruction": ""
+      },
+      {
+        "title": "Change Costumes",
+        "titleVi": "Thay đổi trang phục",
+        "content": "Click on the 'Change Costumes' block to change costumes.",
+        "image": "imagine-a-world_09_change-costumes.png",
+        "instruction": ""
+      },
+      {
+        "title": "Glide to a Point",
+        "titleVi": "Lướt đến một điểm",
+        "content": "Click on the 'Glide to a Point' block to glide to a point.",
+        "image": "imagine-a-world_10_glide-to-point.png",
+        "instruction": ""
+      },
+      {
+        "title": "Grow and Shrink",
+        "titleVi": "Lớn và nhỏ",
+        "content": "Click on the 'Grow and Shrink' block to grow and shrink.",
+        "image": "imagine-a-world_11_grow-and-shrink.png",
+        "instruction": ""
+      },
+      {
+        "title": "Choose Another Backdrop",
+        "titleVi": "Chọn phông nền khác",
+        "content": "Click on the 'Choose Another Backdrop' block to choose another backdrop.",
+        "image": "imagine-a-world_12_choose-another-backdrop.png",
+        "instruction": ""
+      },
+      {
+        "title": "Switch Backdrops",
+        "titleVi": "Chuyển phông nền",
+        "content": "Click on the 'Switch Backdrops' block to switch backdrops.",
+        "image": "imagine-a-world_13_switch-backdrops.png",
+        "instruction": ""
+      },
+      {
+        "title": "Add a Sound & Record a Sound",
+        "titleVi": "Thêm âm thanh & ghi âm thanh",
+        "content": "Click on the 'Add a Sound & Record a Sound' block to add a sound & record a sound.",
+        "image": "imagine-a-world_14_add-sound-record.png",
+        "instruction": ""
+      },
+      {
+        "title": "Choose Your Sound",
+        "titleVi": "Chọn âm thanh của bạn",
+        "content": "Click on the 'Choose Your Sound' block to choose your sound.",
+        "image": "imagine-a-world_15_choose-your-sound.png",
+        "instruction": ""
+      }
+    ]
+  },
+  {
+    "id": "pong-game",
+    "title": "Pong Game",
+    "titleVi": "Trò Chơi Pong",
+    "category": "prompts",
+    "difficulty": "prompts",
+    "description": "Learn how to create a pong game",
+    "descriptionVi": "Học cách tạo trò chơi Pong",
+    "image": "pong.jpg",
+    "tags": [
+      "ai",
+      "games",
+      "ideas"
+    ],
+    "steps": [
+      {
+        "title": "Add a Backdrop",
+        "titleVi": "Thêm phông nền",
+        "content": "Click on the 'Add a Backdrop' block to add a backdrop.",
+        "image": "pong-game_01_add-backdrop.png",
+        "instruction": ""
+      },
+      {
+        "title": "Add a Ball Sprite",
+        "titleVi": "Thêm nhân vật bóng",
+        "content": "Click on the 'Add a Ball Sprite' block to add a ball sprite.",
+        "image": "pong-game_02_add-ball-sprite.pn",
+        "instruction": ""
+      },
+      {
+        "title": "Bounce Around",
+        "titleVi": "Nhảy lên và xuống",
+        "content": "Click on the 'Bounce Around' block to bounce around.",
+        "image": "pong-game_03_bounce-around.pn",
+        "instruction": ""
+      },
+      {
+        "title": "Add a Paddle",
+        "titleVi": "Thêm nhân vật thanh đỡ",
+        "content": "Click on the 'Add a Paddle' block to add a paddle.",
+        "image": "pong-game_04_add-paddle.png",
+        "instruction": ""
+      },
+      {
+        "title": "Move the Paddle",
+        "titleVi": "Di chuyển thanh đỡ",
+        "content": "Click on the 'Move the Paddle' block to move the paddle.",
+        "image": "pong-game_05_move-paddle.png",
+        "instruction": ""
+      },
+      {
+        "title": "Select the Ball Sprite",
+        "titleVi": "Chọn nhân vật bóng",
+        "content": "Click on the 'Select the Ball Sprite' block to select the ball sprite.",
+        "image": "pong-game_06_select-ball-sprite.pn",
+        "instruction": ""
+      },
+      {
+        "title": "Add Code to Bounce the Ball Off the Paddle",
+        "titleVi": "Thêm code để nhảy lên và xuống",
+        "content": "Click on the 'Add Code to Bounce the Ball Off the Paddle' block to add code to bounce the ball off the paddle.",
+        "image": "pong-game_07_bounce-ball-off-paddle.png",
+        "instruction": ""
+      },
+      {
+        "title": "Add a Score",
+        "titleVi": "Thêm điểm số",
+        "content": "Click on the 'Add a Score' block to add a score.",
+        "image": "pong-game_08_add-score.png",
+        "instruction": ""
+      },
+      {
+        "title": "Choose 'Score' from the Menu",
+        "titleVi": "Chọn 'Điểm số' từ menu",
+        "content": "Click on the 'Choose 'Score' from the Menu' block to choose 'Score' from the menu.",
+        "image": "pong-game_09_choose-score-from-menu.png",
+        "instruction": ""
+      },
+      {
+        "title": "Insert the 'Change Score' Block",
+        "titleVi": "Chèn khối 'Thay đổi điểm số'",
+        "content": "Click on the 'Insert the 'Change Score' Block' block to insert the 'Change Score' block.",
+        "image": "pong-game_10_insert-change-score-block.png",
+        "instruction": ""
+      },
+      {
+        "title": "Reset Score",
+        "titleVi": "Reset điểm số",
+        "content": "Click on the 'Reset Score' block to reset score.",
+        "image": "pong-game_11_reset-score.png",
+        "instruction": ""
+      },
+      {
+        "title": "Add the Line Sprite",
+        "titleVi": "Thêm nhân vật đường",
+        "content": "Click on the 'Add the Line Sprite' block to add the line sprite.",
+        "image": "pong-game_12_add-line-sprite.pn",
+        "instruction": ""
+      },
+      {
+        "title": "Game Over",
+        "titleVi": "Game over",
+        "content": "Click on the 'Game Over' block to game over.",
+        "image": "pong-game_13_game-over.png",
+        "instruction": ""
+      }
+    ]
+  },
+  {
+    "id": "make-a-clicker-game",
+    "title": "Make a Clicker Game",
+    "titleVi": "Tạo Trò Chơi Click",
+    "category": "prompts",
+    "difficulty": "prompts",
+    "description": "Learn how to create a clicker game",
+    "descriptionVi": "Học cách tạo trò chơi click",
+    "image": "pop-game.jpg",
+    "tags": [
+      "games"
+    ],
+    "steps": [
+      {
+        "title": "Pick a Sprite",
+        "titleVi": "Chọn nhân vật",
+        "content": "Click on the 'Pick a Sprite' block to pick a sprite.",
+        "image": "make-a-clicker-game_01_pick-sprite.png",
+        "instruction": ""
+      },
+      {
+        "title": "Play a Sound When Clicked",
+        "titleVi": "Phát âm thanh khi nhấn",
+        "content": "Click on the 'Play a Sound When Clicked' block to play a sound when clicked.",
+        "image": "make-a-clicker-game_02_play-sound-when-clicked.png",
+        "instruction": ""
+      },
+      {
+        "title": "Create Score Variable",
+        "titleVi": "Tạo biến điểm số",
+        "content": "Click on the 'Create Score Variable' block to create a score variable.",
+        "image": "make-a-clicker-game_03_create-score-variable.png",
+        "instruction": ""
+      },
+      {
+        "title": "When Clicked Increase Score",
+        "titleVi": "Khi nhấn tăng điểm số",
+        "content": "Click on the 'When Clicked Increase Score' block to when clicked increase score.",
+        "image": "make-a-clicker-game_04_when-clicked-increase-score.png",
+        "instruction": ""
+      },
+      {
+        "title": "Go to a random postion",
+        "titleVi": "Đi đến một vị trí ngẫu nhiên",
+        "content": "Click on the 'Go to a random postion' block to go to a random postion.",
+        "image": "make-a-clicker-game_05_go-to-random-position.png",
+        "instruction": ""
+      },
+      {
+        "title": "Change Costume",
+        "titleVi": "Thay đổi trang phục",
+        "content": "Click on the 'Change Costume' block to change costume.",
+        "image": "make-a-clicker-game_06_change-costume.png",
+        "instruction": ""
+      },
+      {
+        "title": "Reset Score",
+        "titleVi": "Reset điểm số",
+        "content": "Click on the 'Reset Score' block to reset score.",
+        "image": "make-a-clicker-game_07_reset-score.png",
+        "instruction": ""
+      }
+    ]
+  },
+  {
+    "id": "make-a-chase-game",
+    "title": "Make a Chase Game",
+    "titleVi": "Tạo Trò Chơi Đuổi Bắt",
+    "category": "prompts",
+    "difficulty": "prompts",
+    "description": "Learn how to create a chase game",
+    "descriptionVi": "Học cách tạo trò chơi đuổi bắt",
+    "image": "chase-game.jpg",
+    "tags": [
+      "games"
+    ],
+    "steps": [
+      {
+        "title": "Add a Backdrop",
+        "titleVi": "Thêm phông nền",
+        "content": "Click on the 'Add a Backdrop' block to add a backdrop.",
+        "image": "make-a-chase-game_01_add-backdrop.png",
+        "instruction": ""
+      },
+      {
+        "title": "Add a Sprite",
+        "titleVi": "Thêm nhân vật",
+        "content": "Click on the 'Add a Sprite' block to add a sprite.",
+        "image": "make-a-chase-game_02_add-sprite.png",
+        "instruction": ""
+      },
+      {
+        "title": "Move Right & Left With Arrow Keys",
+        "titleVi": "Di chuyển phải & trái bằng phím mũi tên",
+        "content": "Click on the 'Move Right & Left With Arrow Keys' block to move right & left with arrow keys.",
+        "image": "make-a-chase-game_03_move-right-left-arrow-keys.png",
+        "instruction": ""
+      },
+      {
+        "title": "Move Up & Down With Arrow Keys",
+        "titleVi": "Di chuyển lên & xuống bằng phím mũi tên",
+        "content": "Click on the 'Move Up & Down With Arrow Keys' block to move up & down with arrow keys.",
+        "image": "make-a-chase-game_04_move-up-down-arrow-keys.png",
+        "instruction": ""
+      },
+      {
+        "title": "Add Another Sprite",
+        "titleVi": "Thêm nhân vật khác",
+        "content": "Click on the 'Add Another Sprite' block to add another sprite.",
+        "image": "make-a-chase-game_05_add-another-sprite.png",
+        "instruction": ""
+      },
+      {
+        "title": "Move Randomly",
+        "titleVi": "Di chuyển ngẫu nhiên",
+        "content": "Click on the 'Move Randomly' block to move randomly.",
+        "image": "make-a-chase-game_06_move-randomly.png",
+        "instruction": ""
+      },
+      {
+        "title": "In Octopus Sprite, When Touching Play Sound",
+        "titleVi": "Trong nhân vật ốc sên, khi chạm phát âm thanh",
+        "content": "Click on the 'In Octopus Sprite, When Touching Play Sound' block to in octopus sprite, when touching play sound.",
+        "image": "make-a-chase-game_07_octopus-touching-play-sound.png",
+        "instruction": ""
+      },
+      {
+        "title": "Create Score Variable",
+        "titleVi": "Tạo biến điểm số",
+        "content": "Click on the 'Create Score Variable' block to create a score variable.",
+        "image": "make-a-chase-game_08_create-score-variable.png",
+        "instruction": ""
+      },
+      {
+        "title": "In Octopus Sprite, When Touching Add Sound",
+        "titleVi": "Trong nhân vật ốc sên, khi chạm thêm âm thanh",
+        "content": "Click on the 'In Octopus Sprite, When Touching Add Sound' block to in octopus sprite, when touching add sound.",
+        "image": "make-a-chase-game_09_octopus-touching-add-sound.png",
+        "instruction": ""
+      }
+    ]
+  },
+  {
+    "id": "code-a-cartoon",
+    "title": "Code a Cartoon",
+    "titleVi": "Lập Trình Hoạt Hình",
+    "category": "prompts",
+    "difficulty": "prompts",
+    "description": "Learn how to create a cartoon",
+    "descriptionVi": "Học cách tạo hoạt hình",
+    "image": "code-a-cartoon.jpg",
+    "tags": [
+      "ai",
+      "games",
+      "ideas"
+    ],
+    "steps": [
+      {
+        "title": "Say Something When You Click the Green Flag",
+        "titleVi": "Nói điều gì đó khi bạn nhấn cờ xanh",
+        "content": "Click on the 'Say Something When You Click the Green Flag' block to say something when you click the green flag.",
+        "image": "code-a-cartoon_01_say-something-click-green-flag.png",
+        "instruction": ""
+      },
+      {
+        "title": "Animation a Character When You Click It",
+        "titleVi": "Tạo hoạt hình cho nhân vật khi bạn nhấn vào nó",
+        "content": "Click on the 'Animation a Character When You Click It' block to animation a character when you click it.",
+        "image": "code-a-cartoon_02_animate-character-when-clicked.png",
+        "instruction": ""
+      },
+      {
+        "title": "Select a Diffrent Character",
+        "titleVi": "Chọn nhân vật khác",
+        "content": "Click on the 'Select a Diffrent Character' block to select a diffrent character.",
+        "image": "code-a-cartoon_03_select-different-character.png",
+        "instruction": ""
+      },
+      {
+        "title": "Use a Minus Sign to Get Smaller",
+        "titleVi": "Sử dụng dấu trừ để làm nhỏ hơn",
+        "content": "Click on the 'Say Something When You Click a Character' block to say something when you click a character.",
+        "image": "code-a-cartoon_04_use-minus-sign-get-smaller.png",
+        "instruction": ""
+      },
+      {
+        "title": "Make a Character Grow and Shrink",
+        "titleVi": "Làm nhân vật lớn và nhỏ",
+        "content": "Click on the 'Make a Character Grow and Shrink' block to make a character grow and shrink.",
+        "image": "code-a-cartoon_05_make-character-grow-shrink.png",
+        "instruction": ""
+      },
+      {
+        "title": "Select a Diffrent Character",
+        "titleVi": "Chọn nhân vật khác",
+        "content": "Click on the 'Select a Diffrent Character' block to select a diffrent character.",
+        "image": "code-a-cartoon_06_select-different-character-2.png",
+        "instruction": ""
+      },
+      {
+        "title": "Jump Up and Down",
+        "titleVi": "Nhảy lên và xuống",
+        "content": "Click on the 'Jump Up and Down' block to jump up and down.",
+        "image": "code-a-cartoon_07_jump-up-down.png",
+        "instruction": ""
+      },
+      {
+        "title": "Click a Character to Change Scenes",
+        "titleVi": "Nhấn vào nhân vật để thay đổi cảnh",
+        "content": "Click on the 'Click a Character to Change Scenes' block to click a character to change scenes.",
+        "image": "code-a-cartoon_08_click-character-change-scenes.png",
+        "instruction": ""
+      },
+      {
+        "title": "Glide Around",
+        "titleVi": "Lướt xung quanh",
+        "content": "Click on the 'Glide Around' block to glide around.",
+        "image": "code-a-cartoon_09_glide-around.png",
+        "instruction": ""
+      },
+      {
+        "title": "Change Costumes",
+        "titleVi": "Thay đổi trang phục",
+        "content": "Click on the 'Change Costumes' block to change costumes.",
+        "image": "code-a-cartoon_10_change-costumes.png",
+        "instruction": ""
+      },
+      {
+        "title": "Choose More Characters to Add to Your Cartoon",
+        "titleVi": "Chọn nhiều nhân vật để thêm vào hoạt hình của bạn",
+        "content": "Click on the 'Choose More Characters to Add to Your Cartoon' block to choose more characters to add to your cartoon.",
+        "image": "code-a-cartoon_11_choose-more-characters.png",
+        "instruction": ""
+      }
+    ]
+  },
+  {
+    "id": "animate-an-adventure-game",
+    "title": "Animate an Adventure Game",
+    "titleVi": "Tạo Hoạt Hình Trò Chơi Phiêu Lưu",
+    "category": "prompts",
+    "difficulty": "prompts",
+    "description": "Learn how to create an adventure game",
+    "descriptionVi": "Học cách tạo trò chơi phiêu lưu",
+    "image": "cartoon-network.jpg",
+    "tags": [
+      "ai",
+      "games",
+      "ideas"
+    ],
+    "steps": [
+      {
+        "title": "Choose a Character to Show",
+        "titleVi": "Chọn nhân vật để hiển thị",
+        "content": "Click on the 'Choose a Character to Show' block to choose a character to show.",
+        "image": "animate-an-adventure-game_01_choose-character-show.gif",
+        "instruction": "f"
+      },
+      {
+        "title": "Say Something",
+        "titleVi": "Nói điều gì đó",
+        "content": "Click on the 'Say Something' block to say something.",
+        "image": "animate-an-adventure-game_02_say-something.png",
+        "instruction": ""
+      },
+      {
+        "title": "Glide Around",
+        "titleVi": "Lướt xung quanh",
+        "content": "Click on the 'Glide Around' block to glide around.",
+        "image": "animate-an-adventure-game_03_glide-around.png",
+        "instruction": ""
+      },
+      {
+        "title": "Choose an Object to Chase",
+        "titleVi": "Chọn vật thể để theo",
+        "content": "Click on the 'Choose an Object to Chase' block to choose an object to chase.",
+        "image": "animate-an-adventure-game_04_choose-object-chase.png",
+        "instruction": ""
+      },
+      {
+        "title": "Collect Objects",
+        "titleVi": "Thu thập vật thể",
+        "content": "Click on the 'Collect Objects' block to collect objects.",
+        "image": "animate-an-adventure-game_05_collect-objects.png",
+        "instruction": ""
+      },
+      {
+        "title": "Make a Score Variable",
+        "titleVi": "Tạo biến điểm số",
+        "content": "Click on the 'Make a Score Variable' block to make a score variable.",
+        "image": "animate-an-adventure-game_06_make-score-variable.png",
+        "instruction": ""
+      },
+      {
+        "title": "Keep Score",
+        "titleVi": "Giữ điểm số",
+        "content": "Click on the 'Keep Score' block to keep score.",
+        "image": "animate-an-adventure-game_07_keep-score.png",
+        "instruction": ""
+      },
+      {
+        "title": "Level Up: CHange Backdrop",
+        "titleVi": "Nâng cấp: Thay đổi phông nền",
+        "content": "Click on the 'Level Up: CHange Backdrop' block to level up: chage backdrop.",
+        "image": "animate-an-adventure-game_08_level-up-change-backdrop.png",
+        "instruction": ""
+      }
+    ]
+  }
+]

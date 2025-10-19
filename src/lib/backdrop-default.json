@@ -1,0 +1,47 @@
+[
+    {
+        "name": "Arctic",
+        "tags": [
+            "outdoors",
+            "cold",
+            "north pole",
+            "south pole",
+            "ice",
+            "antarctica",
+            "robert hunter"
+        ],
+        "assetId": "67e0db3305b3c8bac3a363b1c428892e",
+        "bitmapResolution": 2,
+        "dataFormat": "png",
+        "md5ext": "67e0db3305b3c8bac3a363b1c428892e.png",
+        "rotationCenterX": 480,
+        "rotationCenterY": 360
+    },
+    {
+        "name": "Baseball 1",
+        "tags": [
+            "baseball",
+            "sports",
+            "outdoors",
+            "alex eben meyer"
+        ],
+        "assetId": "825d9b54682c406215d9d1f98a819449",
+        "bitmapResolution": 1,
+        "dataFormat": "svg",
+        "md5ext": "825d9b54682c406215d9d1f98a819449.svg",
+        "rotationCenterX": 240,
+        "rotationCenterY": 180
+    },
+    {
+        "name": "Beach Malibu",
+        "tags": [
+            "outdoors"
+        ],
+        "assetId": "050615fe992a00d6af0e664e497ebf53",
+        "bitmapResolution": 2,
+        "dataFormat": "png",
+        "md5ext": "050615fe992a00d6af0e664e497ebf53.png",
+        "rotationCenterX": 480,
+        "rotationCenterY": 360
+    }
+]

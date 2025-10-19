@@ -1,0 +1,66 @@
+[
+    {
+        "name": "cat-a",
+        "tags": [
+            "animals",
+            "cat",
+            "kitten",
+            "kitty",
+            "mammal",
+            "orange",
+            "scratch cat"
+        ],
+        "assetId": "bcf454acf82e4504149f7ffe07081dbc",
+        "bitmapResolution": 1,
+        "dataFormat": "svg",
+        "md5ext": "bcf454acf82e4504149f7ffe07081dbc.svg",
+        "rotationCenterX": 48,
+        "rotationCenterY": 50
+    },
+    {
+        "name": "cat-b",
+        "tags": [
+            "animals",
+            "cat",
+            "kitten",
+            "kitty",
+            "mammal",
+            "orange",
+            "scratch cat"
+        ],
+        "assetId": "0fb9be3e8397c983338cb71dc84d0b25",
+        "bitmapResolution": 1,
+        "dataFormat": "svg",
+        "md5ext": "0fb9be3e8397c983338cb71dc84d0b25.svg",
+        "rotationCenterX": 46,
+        "rotationCenterY": 53
+    },
+    {
+        "name": "bear-a",
+        "tags": [
+            "animals",
+            "ipzy",
+            "walking"
+        ],
+        "assetId": "deef1eaa96d550ae6fc11524a1935024",
+        "bitmapResolution": 1,
+        "dataFormat": "svg",
+        "md5ext": "deef1eaa96d550ae6fc11524a1935024.svg",
+        "rotationCenterX": 100,
+        "rotationCenterY": 90
+    },
+    {
+        "name": "bear-b",
+        "tags": [
+            "animals",
+            "ipzy",
+            "walking"
+        ],
+        "assetId": "6f303e972f33fcb7ef36d0d8012d0975",
+        "bitmapResolution": 1,
+        "dataFormat": "svg",
+        "md5ext": "6f303e972f33fcb7ef36d0d8012d0975.svg",
+        "rotationCenterX": 94,
+        "rotationCenterY": 190.66666666666666
+    }
+]
