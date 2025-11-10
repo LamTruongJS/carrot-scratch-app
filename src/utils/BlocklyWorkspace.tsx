@@ -779,6 +779,26 @@ const BlocklyWorkspace: React.FC<BlocklyWorkspaceProps> = ({
     }
   }, [spriteBlocks]);
 
+  // Listen for autosave restore completion to ensure blocks are loaded
+  useEffect(() => {
+    const handleAutosaveBlocksReady = () => {
+      if (currentSprite !== undefined && workspace.current) {
+        // Small delay to ensure Redux state has propagated
+        setTimeout(() => {
+          const targetBlocks = spriteBlocks[currentSprite];
+          if (targetBlocks) {
+            loadSpriteBlocks(currentSprite);
+          }
+        }, 100);
+      }
+    };
+
+    window.addEventListener('autosave-blocks-ready', handleAutosaveBlocksReady);
+    return () => {
+      window.removeEventListener('autosave-blocks-ready', handleAutosaveBlocksReady);
+    };
+  }, [currentSprite, spriteBlocks]);
+
   // Main initialization effect
   useEffect(() => {
     if (blocklyDiv.current) {
