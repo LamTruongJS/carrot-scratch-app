@@ -1,12 +1,15 @@
 import React from 'react';
+import { useI18n } from '@/contexts/i18nContext';
 
 interface LoadingScreenProps {
   message?: string;
 }
 
 export const LoadingScreen: React.FC<LoadingScreenProps> = ({ 
-  message = 'Đang tải dữ liệu...' 
+  message 
 }) => {
+  const { t } = useI18n();
+  const displayMessage = message || t.common.loading;
   return (
     <div
       style={{
@@ -47,7 +50,7 @@ export const LoadingScreen: React.FC<LoadingScreenProps> = ({
           textAlign: 'center',
         }}
       >
-        {message}
+        {displayMessage}
       </p>
 
       {/* CSS animation for spinner */}

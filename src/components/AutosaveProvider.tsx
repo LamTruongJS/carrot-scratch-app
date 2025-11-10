@@ -257,7 +257,7 @@ export const AutosaveProvider: React.FC<AutosaveProviderProps> = ({
 
   return (
     <>
-      {isLoading && <LoadingScreen message="Đang tải dữ liệu..." />}
+      {isLoading && <LoadingScreen />}
       {children}
     </>
   );
