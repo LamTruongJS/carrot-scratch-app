@@ -44,6 +44,7 @@ export interface Translations {
     add: string;
     remove: string;
     close: string;
+    loading: string;
   };
   // Sprite/Stage controls
   sprite: {
@@ -525,6 +526,7 @@ const translations: Record<Language, Translations> = {
       add: 'Add',
       remove: 'Remove',
       close: 'Close',
+      loading: 'Loading data...',
     },
     sprite: {
       name: 'Name',
@@ -1001,6 +1003,7 @@ const translations: Record<Language, Translations> = {
       add: 'Thêm',
       remove: 'Xóa',
       close: 'Đóng',
+      loading: 'Đang tải dữ liệu...',
     },
     sprite: {
       name: 'Tên',

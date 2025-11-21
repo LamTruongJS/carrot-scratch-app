@@ -82,6 +82,7 @@ import {
 import { ProjectManager } from '@/utils/ProjectManager';
 import { nanoid } from 'nanoid';
 import { getDefaultSprite } from '@/utils';
+import { store } from '@/store';
 import spritesPrimary from '@/lib/sprites.json';
 import spritesBackup from '@/lib/sprites-default.json';
 import backdropsPrimary from '@/lib/backdrops.json';
@@ -1998,44 +1999,81 @@ export const useCodeLogic = () => {
       dispatch(setAllSprites(tempSprite));
       dispatch(setAllBackdrop(tempBackdrop));
 
-      // Add default backdrop to stage if no backdrops exist
-      if (backdrops.length === 0 && tempBackdrop.length > 0) {
-        const defaultBackdrop = tempBackdrop[0]; // Take first available backdrop
-        const backdropForStage: BackdropOfStage = {
-          ...defaultBackdrop,
-          idForStage: nanoid(),
-        };
-        dispatch(addBackdropToStage(backdropForStage));
-        dispatch(setSelectedBackdrop(backdropForStage));
-      }
+      // Function to add default sprites/backdrops if needed
+      const addDefaultsIfNeeded = () => {
+        const currentState = store.getState();
+        const currentBackdrops = currentState.backdrop.backdropOfStage;
+        const currentSprites = currentState.sprite.spritesOfStage;
 
-      const catSprite = tempSprite.find((sprite) => sprite.name === 'Cat');
-      if (catSprite && !selectedSpriteRef.current?.idForStage) {
-        const newSprite: Sprite = {
-          ...catSprite,
-          sounds: catSprite.sounds.map((item) => ({
-            ...item,
-            id: nanoid(),
-          })),
-          costumes: catSprite.costumes.map((item, index) => ({
-            ...item,
-            name: 'Costume' + (index + 1),
-            id: nanoid(),
-          })),
-        };
-        newSprite.currentSound = newSprite.sounds[0];
-        newSprite.currentCostumes = newSprite.costumes[0];
-        const idForStage = nanoid();
-        const defaultSprite = getDefaultSprite(newSprite, idForStage);
-        dispatch(addSpriteToStage(defaultSprite));
-        dispatch(setSelectedSprite(defaultSprite));
-        setCurrentSprite(idForStage);
+        // Add default backdrop to stage if no backdrops exist
+        if (currentBackdrops.length === 0 && tempBackdrop.length > 0) {
+          const defaultBackdrop = tempBackdrop[0];
+          const backdropForStage: BackdropOfStage = {
+            ...defaultBackdrop,
+            idForStage: nanoid(),
+          };
+          dispatch(addBackdropToStage(backdropForStage));
+          dispatch(setSelectedBackdrop(backdropForStage));
+        }
 
-        // Create default "my variable" for the sprite
-        createVariable('my variable', false, idForStage, 'variable');
+        // Add default Cat sprite if no sprites exist
+        const catSprite = tempSprite.find((sprite) => sprite.name === 'Cat');
+        if (catSprite && currentSprites.length === 0) {
+          const newSprite: Sprite = {
+            ...catSprite,
+            sounds: catSprite.sounds.map((item) => ({
+              ...item,
+              id: nanoid(),
+            })),
+            costumes: catSprite.costumes.map((item, index) => ({
+              ...item,
+              name: 'Costume' + (index + 1),
+              id: nanoid(),
+            })),
+          };
+          newSprite.currentSound = newSprite.sounds[0];
+          newSprite.currentCostumes = newSprite.costumes[0];
+          const idForStage = nanoid();
+          const defaultSprite = getDefaultSprite(newSprite, idForStage);
+          dispatch(addSpriteToStage(defaultSprite));
+          dispatch(setSelectedSprite(defaultSprite));
+          setCurrentSprite(idForStage);
 
-        spriteDefaults.storeDefaults(defaultSprite);
-      }
+          // Create default "my variable" for the sprite
+          createVariable('my variable', false, idForStage, 'variable');
+
+          spriteDefaults.storeDefaults(defaultSprite);
+        }
+      };
+
+      // Track if we've already handled defaults
+      let defaultsHandled = false;
+
+      // Listen for autosave events to know when to add defaults
+      const handleAutosaveRestoreComplete = () => {
+        // Autosave restored successfully, don't add defaults
+        defaultsHandled = true;
+      };
+
+      const handleAutosaveNewProjectReady = () => {
+        // No autosave or invalid data - handleNewProject will be called by Layout
+        // Don't add defaults here, let handleNewProject handle it
+        defaultsHandled = true;
+      };
+
+      window.addEventListener('autosave-restore-complete', handleAutosaveRestoreComplete);
+      window.addEventListener('autosave-new-project-ready', handleAutosaveNewProjectReady);
+
+      // Fallback: if events don't fire within 1 second, check and add defaults
+      // This ensures we always have defaults even if autosave system fails
+      setTimeout(() => {
+        if (!defaultsHandled) {
+          addDefaultsIfNeeded();
+        }
+        // Clean up listeners
+        window.removeEventListener('autosave-restore-complete', handleAutosaveRestoreComplete);
+        window.removeEventListener('autosave-new-project-ready', handleAutosaveNewProjectReady);
+      }, 1000);
 
       startTimer();
     };

@@ -1055,28 +1055,25 @@ export const useCommandExecutor = (context: CommandExecutorContext) => {
         }
 
         case MOTION_KEY.CHANGE_X_BY: {
-          // Treat the provided value as "steps" along current direction
+          // Change X coordinate by the provided value
           const currentPos = getCurrentSpritePosition(spriteId);
-          const rawSteps = await context.evaluateExpression(command.value) || 0;
-          const steps = validateNumberOrSkip(rawSteps);
+          const rawDeltaX = await context.evaluateExpression(command.value) || 0;
+          const deltaX = validateNumberOrSkip(rawDeltaX);
 
-          // Skip operation if steps is not a valid number
-          if (steps === null) {
-            context.setExecutionLog((prev) => [...prev, `Change X by skipped: invalid value "${rawSteps}"`]);
+          // Skip operation if deltaX is not a valid number
+          if (deltaX === null) {
+            context.setExecutionLog((prev) => [...prev, `Change X by skipped: invalid value "${rawDeltaX}"`]);
             break;
           }
-          const trigAngle = 90 - currentPos.angle;
-          const radians = (trigAngle * Math.PI) / 180;
 
-          const unclampedX = currentPos.x + Math.cos(radians) * steps;
-          const unclampedY = currentPos.y + Math.sin(radians) * steps;
-          const { x: newX, y: newY } = clampToStage(unclampedX, unclampedY);
-          context.updateSpriteById(spriteId, { x: newX, y: newY, isMoving: true });
-          updateCachedPosition(spriteId, { x: newX, y: newY });
+          const newX = currentPos.x + deltaX;
+          const { x: clampedX, y: newY } = clampToStage(newX, currentPos.y);
+          context.updateSpriteById(spriteId, { x: clampedX, y: newY, isMoving: true });
+          updateCachedPosition(spriteId, { x: clampedX, y: newY });
 
           context.setExecutionLog((prev) => [
             ...prev,
-            `Move ${steps} steps (from change x by) at ${Math.round(currentPos.angle)}°`,
+            `Change X by ${deltaX} (from ${Math.round(currentPos.x)} to ${Math.round(clampedX)})`,
           ]);
 
           await new Promise((res) => setTimeout(res, 80));
@@ -1087,7 +1084,7 @@ export const useCommandExecutor = (context: CommandExecutorContext) => {
         }
 
         case MOTION_KEY.SET_X: {
-          // Convert absolute target x into a delta, then move that many steps along direction
+          // Set X coordinate to the provided value
           const rawTargetX = await context.evaluateExpression(command.value) || 0;
           const targetX = validateNumberOrSkip(rawTargetX);
 
@@ -1097,18 +1094,11 @@ export const useCommandExecutor = (context: CommandExecutorContext) => {
             break;
           }
           const currentPos = getCurrentSpritePosition(spriteId);
-          const steps = (targetX - currentPos.x);
-          const trigAngle = 90 - currentPos.angle;
-          const radians = (trigAngle * Math.PI) / 180;
+          const { x: clampedX, y: newY } = clampToStage(targetX, currentPos.y);
+          context.updateSpriteById(spriteId, { x: clampedX, y: newY, isMoving: true });
+          updateCachedPosition(spriteId, { x: clampedX, y: newY });
 
-          const unclampedX = currentPos.x + Math.cos(radians) * steps;
-          const unclampedY = currentPos.y + Math.sin(radians) * steps;
-          const { x: newX, y: newY } = clampToStage(unclampedX, unclampedY);
-          context.updateSpriteById(spriteId, { x: newX, y: newY, isMoving: true });
-          updateCachedPosition(spriteId, { x: newX, y: newY });
-
-
-          context.setExecutionLog((prev) => [...prev, `Move ${Math.round(steps)} steps (from set x to ${Math.round(targetX)}) at ${Math.round(currentPos.angle)}°`]);
+          context.setExecutionLog((prev) => [...prev, `Set X to ${Math.round(clampedX)} (from ${Math.round(currentPos.x)})`]);
 
           await new Promise((res) => setTimeout(res, 80));
           if (!stopManager.shouldStop(scriptId, spriteId)) {
@@ -1118,29 +1108,25 @@ export const useCommandExecutor = (context: CommandExecutorContext) => {
         }
 
         case MOTION_KEY.CHANGE_Y_BY: {
-          // Treat the provided value as "steps" along current direction
+          // Change Y coordinate by the provided value
           const currentPos = getCurrentSpritePosition(spriteId);
-          const rawSteps = await context.evaluateExpression(command.value) || 0;
-          const steps = validateNumberOrSkip(rawSteps);
+          const rawDeltaY = await context.evaluateExpression(command.value) || 0;
+          const deltaY = validateNumberOrSkip(rawDeltaY);
 
-          // Skip operation if steps is not a valid number
-          if (steps === null) {
-            context.setExecutionLog((prev) => [...prev, `Change Y by skipped: invalid value "${rawSteps}"`]);
+          // Skip operation if deltaY is not a valid number
+          if (deltaY === null) {
+            context.setExecutionLog((prev) => [...prev, `Change Y by skipped: invalid value "${rawDeltaY}"`]);
             break;
           }
-          const trigAngle = 90 - currentPos.angle;
-          const radians = (trigAngle * Math.PI) / 180;
 
-          const unclampedX = currentPos.x + Math.cos(radians) * steps;
-          const unclampedY = currentPos.y + Math.sin(radians) * steps;
-          const { x: newX, y: newY } = clampToStage(unclampedX, unclampedY);
-          context.updateSpriteById(spriteId, { x: newX, y: newY, isMoving: true });
-          updateCachedPosition(spriteId, { x: newX, y: newY });
-
+          const newY = currentPos.y + deltaY;
+          const { x: newX, y: clampedY } = clampToStage(currentPos.x, newY);
+          context.updateSpriteById(spriteId, { x: newX, y: clampedY, isMoving: true });
+          updateCachedPosition(spriteId, { x: newX, y: clampedY });
 
           context.setExecutionLog((prev) => [
             ...prev,
-            `Move ${steps} steps (from change y by) at ${Math.round(currentPos.angle)}°`,
+            `Change Y by ${deltaY} (from ${Math.round(currentPos.y)} to ${Math.round(clampedY)})`,
           ]);
 
           await new Promise((res) => setTimeout(res, 80));
@@ -1151,7 +1137,7 @@ export const useCommandExecutor = (context: CommandExecutorContext) => {
         }
 
         case MOTION_KEY.SET_Y: {
-          // Convert absolute target y into a delta, then move that many steps along direction
+          // Set Y coordinate to the provided value
           const rawTargetY = await context.evaluateExpression(command.value) || 0;
           const targetY = validateNumberOrSkip(rawTargetY);
 
@@ -1161,17 +1147,11 @@ export const useCommandExecutor = (context: CommandExecutorContext) => {
             break;
           }
           const currentPos = getCurrentSpritePosition(spriteId);
-          const steps = (targetY - currentPos.y);
-          const trigAngle = 90 - currentPos.angle;
-          const radians = (trigAngle * Math.PI) / 180;
+          const { x: newX, y: clampedY } = clampToStage(currentPos.x, targetY);
+          context.updateSpriteById(spriteId, { x: newX, y: clampedY, isMoving: true });
+          updateCachedPosition(spriteId, { x: newX, y: clampedY });
 
-          const unclampedX = currentPos.x + Math.cos(radians) * steps;
-          const unclampedY = currentPos.y + Math.sin(radians) * steps;
-          const { x: newX, y: newY } = clampToStage(unclampedX, unclampedY);
-          context.updateSpriteById(spriteId, { x: newX, y: newY, isMoving: true });
-          updateCachedPosition(spriteId, { x: newX, y: newY });
-
-          context.setExecutionLog((prev) => [...prev, `Move ${Math.round(steps)} steps (from set y to ${Math.round(targetY)}) at ${Math.round(currentPos.angle)}°`]);
+          context.setExecutionLog((prev) => [...prev, `Set Y to ${Math.round(clampedY)} (from ${Math.round(currentPos.y)})`]);
 
           await new Promise((res) => setTimeout(res, 80));
           if (!stopManager.shouldStop(scriptId, spriteId)) {
